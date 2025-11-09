@@ -1,0 +1,7 @@
+Flask
+Flask_SQLAlchemy
+Flask_Bcrypt
+Flask_Login
+mysqlclient
+python-dotenv
+

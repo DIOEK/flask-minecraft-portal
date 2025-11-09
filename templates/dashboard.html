@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h2>Bem-vindo, {{ username }}!</h2>
+<p>Sua chave de acesso ao servidor Minecraft é:</p>
+<div class="key-box">{{ server_key }}</div>
+{% endblock %}
+
